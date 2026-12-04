@@ -1,6 +1,6 @@
 # Hi 👋, I'm Jayanth M
 
-### Senior Software Engineer | React & TypeScript | Full-Stack Engineering | AI/ML Enthusiast
+### Senior Software Engineer | Full-Stack Engineering | AI/ML Enthusiast
 
 I'm a software engineer with **5+ years of experience** building scalable, user-focused web applications and product experiences.
 
