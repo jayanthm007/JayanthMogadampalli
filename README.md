@@ -17,7 +17,6 @@
 <p align="center">
 </a>
 <a href="https://www.linkedin.com/in/jayanth-mogadampalli-096735156/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="jayanth_mogadampalli" height="30" width="30" /></a>
-<a href="https://www.instagram.com/jayanth_mogadampalli/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="jayanth_mogadampalli" height="30" width="30" /></a>
 <a href="https://medium.com/@jayu6766" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/medium.svg" alt="@jayanthm" height="30" width="30" /></a>
 </p>
 
