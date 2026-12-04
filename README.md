@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Jayanth Mogadampalli</h1>
+<h1 align="center">Hi 👋, I'm Jayanth M</h1>
 <h3 align="center">Full Stack Developer || React Developer  </h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=JayanthMogadampalli" alt="JayanthMogadampalli" /> </p>
 
